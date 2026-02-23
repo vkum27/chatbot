@@ -1,0 +1,1 @@
+Once you run the code, you will get prompt to ask questions to local chatbot. Question should be as per the pdf present in data folder. For Additional Questions, you can use your own pdf also.
